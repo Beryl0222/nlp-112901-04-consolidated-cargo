@@ -28,7 +28,7 @@ class InputPackageTests(unittest.TestCase):
         records = {item["id"]: item for item in read_records(PACKAGE)}
         self.assertGreaterEqual(set(records), {'r09', 'r08'})
         self.assertIn('r08', records['r09']["references"])
-        self.assertIn('K1 外箱仍为空盒', records['r09']["text"])
+        self.assertIn('只允许西区引用', records['r09']["text"])
         process = subprocess.run(
             [sys.executable, "inspect_inputs.py", str(PACKAGE), "--record", 'r09'],
             check=True, capture_output=True, text=True, encoding="utf-8",

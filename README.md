@@ -4,7 +4,7 @@
 
 `materials/inbox.json` 是版本 1 的来件包。每条记录含包内唯一 `id`、资料种类 `kind`、提供方或业务归档范围 `namespace`、接收顺序 `received_order`、标题 `title`、正文 `text` 和原件提供的包内引用 `references`。接收顺序可以不同于正文载明的业务时间。包内编号和引用用于定位来件。正文里的同号对象与别名仍按各自来源区分。正文包含来件方原话及其陈述的业务时间和条件，换行是原文内容的一部分。
 
-此包包含`carton`（如开放箱位 K1）、`ack`（如K2 现场确认）、`correction`（如甲的后续装箱单）、`handoff`（如交接号 H-88）、`carrier-rule`（如东线条件）、`description`（如卖家甲货描）等资料。引用可以指向同时归档或随后补录的来件。
+此包包含`handoff`（如箱位交接 A1）、`accepted`（如原声明 S1 已被采用）、`clarification`（如第一次回复）、`correction`（如更正配件实际装配）、`destination-rule`（如东区归类细则）、`catalog`（如甲款目录）、`description`（如卖家甲货描）等资料。引用可以指向同时归档或随后补录的来件。
 
 运行环境为 Python 3.11.2，使用标准库。运行以下命令可以浏览资料索引、查看原文和核对资料引用。
 
