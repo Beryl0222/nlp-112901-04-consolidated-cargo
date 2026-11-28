@@ -1,0 +1,134 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "description",
+      "namespace": "seller-x",
+      "received_order": 1,
+      "title": "卖家甲货描",
+      "text": "运动灯空盒加外壳，备用电池仅列在网页图注，外箱这批没装电池。盒内有清洁刷。",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "description",
+      "namespace": "seller-y",
+      "received_order": 2,
+      "title": "卖家乙货描",
+      "text": "Two outer packs of lens covers. Spare cells sold separately. One 500 mL maintenance fluid in each pack.",
+      "references": []
+    },
+    {
+      "id": "r03",
+      "kind": "description",
+      "namespace": "seller-z",
+      "received_order": 3,
+      "title": "卖家丙货描",
+      "text": "空盒一件。不含带电件，内有300mL清洁液，液体和包装一起走。",
+      "references": []
+    },
+    {
+      "id": "r04",
+      "kind": "carrier-rule",
+      "namespace": "sea-east",
+      "received_order": 4,
+      "title": "东线条件",
+      "text": "本地合成条件：同箱维护液和清洁液合计不超过1000mL。只承运不含电源件的空盒组。11时截单。",
+      "references": []
+    },
+    {
+      "id": "r05",
+      "kind": "carrier-rule",
+      "namespace": "sea-alt",
+      "received_order": 5,
+      "title": "备用线条件",
+      "text": "每箱可装液体不超过600mL，不接带电货，13时截单。",
+      "references": []
+    },
+    {
+      "id": "r06",
+      "kind": "carton",
+      "namespace": "sea-east",
+      "received_order": 6,
+      "title": "开放箱位 K1",
+      "text": "未封箱，甲卖家空盒一件与乙卖家组同箱。",
+      "references": [
+        "r01",
+        "r02",
+        "r04"
+      ]
+    },
+    {
+      "id": "r07",
+      "kind": "carton",
+      "namespace": "sea-east",
+      "received_order": 7,
+      "title": "封箱箱位 K2",
+      "text": "11时前已封箱，承运方未收，丙箱和甲另一个外箱同放。",
+      "references": [
+        "r01",
+        "r03",
+        "r04"
+      ]
+    },
+    {
+      "id": "r08",
+      "kind": "handoff",
+      "namespace": "sea-east",
+      "received_order": 8,
+      "title": "交接号 H-88",
+      "text": "承运人已签收乙卖家另一箱。当前没有确认是否能退场。",
+      "references": [
+        "r02",
+        "r04"
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "correction",
+      "namespace": "seller-x",
+      "received_order": 9,
+      "title": "甲的后续装箱单",
+      "text": "本次 K2 内的替换件及已转到 H-88 的一袋实际放入旧对照电池。K1 外箱仍为空盒。",
+      "references": [
+        "r01",
+        "r06",
+        "r07",
+        "r08"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "correction",
+      "namespace": "seller-y",
+      "received_order": 10,
+      "title": "乙补发装箱明细",
+      "text": "K1 只装一个 500mL 瓶，另一外包装内为镜盖。",
+      "references": [
+        "r02",
+        "r06"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "ack",
+      "namespace": "sea-east",
+      "received_order": 11,
+      "title": "K2 现场确认",
+      "text": "场方只确认拆封取得一袋替换件，拆出箱位还未给。",
+      "references": []
+    },
+    {
+      "id": "r12",
+      "kind": "carton",
+      "namespace": "sea-alt",
+      "received_order": 12,
+      "title": "备用箱位 K3",
+      "text": "当前空，剩余一个箱位，未封箱。",
+      "references": [
+        "r05"
+      ]
+    }
+  ]
+}
